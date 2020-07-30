@@ -57,4 +57,50 @@ Comparing we see raise in both loss and accuracy when added an embedding layer
 * Import Matplotlib to plot the loss 
 
 * Use the history object of the model to plot the loss curve after adding the embedding layer
+
 ![](https://user-images.githubusercontent.com/60241219/88872273-6d4e9480-d1df-11ea-8b34-dd8dadb44a5c.PNG)
+
+# Part 5 
+
+## Applying PCA on the Data
+
+Import the required libraries
+
+![](https://user-images.githubusercontent.com/60241219/88875929-c91d1b80-d1e7-11ea-9144-aaba25089054.PNG)
+
+* Load the train and test data from cifar10 and one hot encode the outputs
+
+* perform a transpose reshape from (3,32,32) to (32,32,3), normalize the data and them reshape them to fit the model
+
+![](https://user-images.githubusercontent.com/60241219/88875930-c9b5b200-d1e7-11ea-8969-6a1a68c2f219.PNG)
+
+Instantiate PCA, apply PCA on the train data and Transform the data using PCA
+
+![](https://user-images.githubusercontent.com/60241219/88875931-c9b5b200-d1e7-11ea-8ef2-fd622f1a6d47.PNG)
+
+create a model using CNN and compile the model
+
+![](https://user-images.githubusercontent.com/60241219/88875932-c9b5b200-d1e7-11ea-9ade-5a6a2fd2cf1c.PNG)
+
+![](https://user-images.githubusercontent.com/60241219/88875933-ca4e4880-d1e7-11ea-88d6-abafc3cdaf42.PNG)
+
+Train the PCA transformed data using the model compiled and evaluate the model to get the loss and accuracy
+
+![](https://user-images.githubusercontent.com/60241219/88875914-c4586780-d1e7-11ea-9749-98a9dbf45450.PNG)
+
+Plot the loss and accuracy using Matplotlib
+
+![](https://user-images.githubusercontent.com/60241219/88875922-c6bac180-d1e7-11ea-8245-032337defb14.PNG)
+
+Save the model for further use and plot 8 reconstructed images that will be predicted
+
+![](https://user-images.githubusercontent.com/60241219/88875923-c7535800-d1e7-11ea-8bfa-86222158c3c3.PNG)
+
+Using the model predict labels from CNN for images above and plot the images
+
+![](https://user-images.githubusercontent.com/60241219/88875926-c7ebee80-d1e7-11ea-88ff-cf03a504d003.PNG)
+
+![](https://user-images.githubusercontent.com/60241219/88875928-c8848500-d1e7-11ea-8e94-1d14af5cb951.PNG)
+
+
+
